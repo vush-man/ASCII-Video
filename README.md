@@ -55,8 +55,8 @@ You need **Python 3.12 or newer**. The project was developed and tested with Pyt
 **1. Get the code**
 
 ```
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/vush-man/ASCII-Video.git
+cd ASCII-Video
 ```
 
 **2. Create a virtual environment and install the packages**
