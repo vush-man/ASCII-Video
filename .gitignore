@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Videos: your own clips, saved animations and the generated test clip
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Editors and tools
+.vscode/
+.idea/
+.github/modernize/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
